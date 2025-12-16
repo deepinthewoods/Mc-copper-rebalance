@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "## ",
+    " | ",
+    " | "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:copper_ingot"
+    },
+    "|": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "minecraft:copper_hoe",
+    "components": {
+      "minecraft:max_damage": 188,
+      "minecraft:enchantable": {
+        "value": 1
+      }
+    }
+  }
+}
